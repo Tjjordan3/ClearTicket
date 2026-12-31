@@ -73,7 +73,7 @@
       '<div class="mock mock-outlook" role="img" aria-label="Synthetic Outlook export dialog showing Request timed out">' +
         '<div class="win-titlebar">' +
           '<span class="win-dots" aria-hidden="true"></span>' +
-          '<span class="win-title">Outlook — Inbox — Northline Office</span>' +
+          '<span class="win-title">Outlook - Inbox - Northline Office</span>' +
           mailboxChip(redacted) +
         "</div>" +
         '<div class="outlook-ribbon">' +
@@ -138,7 +138,7 @@
       '<div class="mock mock-printer" role="img" aria-label="Synthetic Windows printer page showing Offline beside a printer panel that says Ready">' +
         '<div class="win-titlebar">' +
           '<span class="win-dots" aria-hidden="true"></span>' +
-          "<span>Settings — Printers &amp; scanners</span>" +
+          "<span>Settings: Printers &amp; scanners</span>" +
         "</div>" +
         '<div class="printer-layout">' +
           '<div class="printer-windows">' +
@@ -148,8 +148,8 @@
             "<p>Jobs in queue: 4</p>" +
             "<p>Driver: not shown</p>" +
             '<div class="queue">' +
-              "<p>invoice-1842.pdf — Error</p>" +
-              "<p>invoice-1843.pdf — Error</p>" +
+              "<p>invoice-1842.pdf - Error</p>" +
+              "<p>invoice-1843.pdf - Error</p>" +
             "</div>" +
           "</div>" +
           '<div class="printer-device">' +
@@ -168,7 +168,7 @@
       '<div class="mock mock-teams" role="img" aria-label="Synthetic Teams meeting where the microphone is not picking up sound">' +
         '<div class="win-titlebar teams-bar">' +
           '<span class="win-dots" aria-hidden="true"></span>' +
-          "<span>Teams meeting — Client check-in</span>" +
+          "<span>Teams meeting: Client check-in</span>" +
         "</div>" +
         '<div class="teams-grid">' +
           '<div class="tile speaking"><span>AR</span><em>Alex R.</em></div>' +
@@ -192,7 +192,7 @@
       '<div class="mock mock-update" role="img" aria-label="Synthetic Windows Update screen showing error 0x800f0922 and a rollback">' +
         '<div class="win-titlebar">' +
           '<span class="win-dots" aria-hidden="true"></span>' +
-          "<span>Settings — Windows Update</span>" +
+          "<span>Settings: Windows Update</span>" +
         "</div>" +
         '<div class="update-body">' +
           "<p class=\"crumb\">Windows 11</p>" +

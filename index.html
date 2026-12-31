@@ -3,9 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClearTicket — screenshot to first-touch ticket</title>
+  <title>ClearTicket: screenshot to first-touch ticket</title>
   <meta name="description" content="ClearTicket turns a screenshot and a vague one liner into a complete support ticket a technician can work on first touch, before the ticket ever reaches the help desk.">
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    var FEEDBACK_FORM_URL = "#";
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#demo">Skip to the demo</a>
@@ -16,7 +19,7 @@
       <nav class="site-nav" aria-label="Page">
         <a href="#demo">Demo</a>
         <a href="#how">How it works</a>
-        <a href="#pilot">Pilot</a>
+        <a href="#feedback">Feedback</a>
       </nav>
     </div>
   </header>
@@ -26,7 +29,7 @@
       <p class="eyebrow">Intake for small IT teams</p>
       <h1>ClearTicket</h1>
       <p class="lede">ClearTicket turns a screenshot and a vague one liner into a complete support ticket a technician can work on first touch, before the ticket ever reaches the help desk.</p>
-      <a class="cta" href="#pilot">Request a pilot</a>
+      <a class="cta" data-feedback href="#">Give feedback</a>
       <p class="demo-notice">This page is a canned demo. Nothing is uploaded, and no model is called. Every screenshot and ticket below is synthetic.</p>
     </section>
 
@@ -43,6 +46,7 @@
           <div class="stage-bar" id="stage-bar" role="tablist" aria-label="Demo stages"></div>
           <div class="viewer-body" id="viewer-body"></div>
         </div>
+        <p class="feedback-line">Work tickets for a living? The <a data-feedback href="#">feedback form</a> takes two minutes.</p>
       </div>
     </section>
 
@@ -92,16 +96,15 @@
       </div>
     </section>
 
-    <section class="band" id="pilot">
+    <section class="band" id="feedback">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Pilot offer</p>
-          <h2>Try it with one team before you change anything else</h2>
+          <p class="eyebrow">Feedback</p>
+          <h2>Tell me if this would survive your help desk</h2>
         </div>
         <div class="pilot-panel">
-          <p class="pilot-lead">Free 2 week pilot for one team, then a paid pilot at $149 flat for a team of up to 5 technicians.</p>
-          <p>Pricing is a hypothesis to test. Built-in AI triage usually rides on $19 to $55 per agent platform plans, and standalone triage layers start near $299 a month. ClearTicket aims to undercut that by doing one job, earlier, with no platform switch.</p>
-          <p>If the five cases look like tickets your technicians could work on first touch, the next step is a free pilot with your own redacted intake.</p>
+          <p>This is a demo, not a product yet. Before anything gets built for real, I want to hear from people who work tickets: do tickets like these land on your desk, would the finished version save you a round trip, and what is still missing? Two minutes, five questions, nothing to buy and no sign up.</p>
+          <a class="cta" data-feedback href="#">Give feedback</a>
         </div>
       </div>
     </section>
@@ -115,7 +118,7 @@
         <ul class="privacy-list">
           <li>Redaction happens before the draft is shown, and the user can remove anything else.</li>
           <li>The disclosure screen appears before the first model call, and again every time the provider changes.</li>
-          <li>Images are deleted on the retention schedule the pilot customer picks. The default is 30 days.</li>
+          <li>Images are deleted on the retention schedule the customer picks. The default is 30 days.</li>
           <li>No submission is used to train anything.</li>
           <li>Development never touches real tickets from any employer. This demo uses synthetic screenshots only.</li>
         </ul>
@@ -131,5 +134,13 @@
 
   <script src="js/cases.js"></script>
   <script src="js/app.js"></script>
+  <script>
+    (function () {
+      var links = document.querySelectorAll("[data-feedback]");
+      for (var i = 0; i < links.length; i += 1) {
+        links[i].setAttribute("href", FEEDBACK_FORM_URL);
+      }
+    })();
+  </script>
 </body>
 </html>

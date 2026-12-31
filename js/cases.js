@@ -110,7 +110,7 @@ window.CLEARTICKET_CASES = [
     extracted: {
       summary: "Windows printer settings show Office LaserJet as Offline. A second pane of the same capture shows the printer display reading Ready.",
       facts: [
-        { label: "Error text", value: "Office LaserJet — Offline" },
+        { label: "Error text", value: "Office LaserJet - Offline" },
         { label: "App", value: "Windows printer settings" },
         { label: "Version", value: "not provided" },
         { label: "Settings visible", value: "Printer status Offline in Windows. Printer panel says Ready." },
@@ -138,7 +138,7 @@ window.CLEARTICKET_CASES = [
     ticket: {
       title: "Windows shows Office LaserJet offline while the printer panel says Ready",
       requesterDescription: "printer is broken",
-      errorText: "Office LaserJet — Offline",
+      errorText: "Office LaserJet - Offline",
       appAndVersion: "Windows printer settings, driver version not provided",
       deviceAndOs: "Office LaserJet, Windows 11",
       stepsToReproduce: "From this Windows 11 PC, send a print job to Office LaserJet. Windows reports the printer Offline. The printer display still says Ready.",
