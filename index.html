@@ -3,8 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("clearticket-theme");
+        var theme = stored === "dark" || stored === "light"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      } catch (err) {}
+    })();
+  </script>
   <title>ClearTicket: screenshot to first-touch ticket</title>
   <meta name="description" content="ClearTicket turns a screenshot and a vague one liner into a complete support ticket a technician can work on first touch, before the ticket ever reaches the help desk.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <script>
     var FEEDBACK_FORM_URL = "https://tally.so/r/o9o1GP";
@@ -16,11 +30,22 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top">ClearTicket</a>
-      <nav class="site-nav" aria-label="Page">
-        <a href="#demo">Demo</a>
-        <a href="#how">How it works</a>
-        <a href="#feedback">Feedback</a>
-      </nav>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="Page">
+          <a href="#demo">Demo</a>
+          <a href="#how">How it works</a>
+          <a href="#feedback">Feedback</a>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M14.3 3.2a8.8 8.8 0 1 0 6.5 14.7 7.2 7.2 0 0 1-6.5-14.7z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+            <path fill="currentColor" d="M11.1 2.4h1.8v3.1h-1.8zm0 16.1h1.8v3.1h-1.8zM2.4 11.1h3.1v1.8H2.4zm16.1 0h3.1v1.8h-3.1zM5.1 4.2l1.3-1.3 2.2 2.2-1.3 1.3zm10.3 10.3 1.3-1.3 2.2 2.2-1.3 1.3zM4.2 18.9l2.2-2.2 1.3 1.3-2.2 2.2zm10.3-10.3 2.2-2.2 1.3 1.3-2.2 2.2z"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -31,6 +56,68 @@
       <p class="lede">ClearTicket turns a screenshot and a vague one liner into a complete support ticket a technician can work on first touch, before the ticket ever reaches the help desk.</p>
       <a class="cta" data-feedback href="#">Give feedback</a>
       <p class="demo-notice">This page is a canned demo. Nothing is uploaded, and no model is called. Every screenshot and ticket below is synthetic.</p>
+
+      <a class="hero-preview" href="#demo">
+        <div class="hero-preview-side">
+          <p class="stage-kicker">Messy input</p>
+          <p class="one-liner">“export failed again”</p>
+          <div class="mock mock-outlook" role="img" aria-label="Synthetic Outlook export dialog showing Request timed out">
+            <div class="win-titlebar">
+              <span class="win-dots" aria-hidden="true"></span>
+              <span class="win-title">Outlook - Inbox - Northline Office</span>
+              <span class="mail-chip">j.patel@northline.example</span>
+            </div>
+            <div class="outlook-ribbon">
+              <span>File</span><span>Home</span><span>Send / Receive</span><span>View</span>
+            </div>
+            <div class="outlook-body">
+              <aside class="outlook-folders">
+                <p>Favorites</p><p>Inbox</p><p>Sent Items</p><p>Archive</p>
+              </aside>
+              <div class="outlook-list">
+                <p><strong>Month-end report</strong><span>Need the 30 day CSV</span></p>
+                <p><strong>Vendor statement</strong><span>Attached</span></p>
+                <p><strong>Front desk</strong><span>Printer still acting up</span></p>
+                <p><strong>Office manager</strong><span>Can you resend last month?</span></p>
+                <p><strong>Payroll</strong><span>Timesheets due Friday</span></p>
+                <p><strong>IT queue</strong><span>Waiting on export</span></p>
+              </div>
+            </div>
+            <div class="dialog">
+              <h3>Export to a file</h3>
+              <p>Create a file of a specific type.</p>
+              <label class="choice is-on">Comma Separated Values (CSV)</label>
+              <label class="choice">Outlook Data File (.pst)</label>
+              <div class="dialog-row"><span>Folder</span><span>Inbox</span></div>
+              <div class="dialog-row"><span>Date range</span><span>Last 30 days</span></div>
+              <p class="error-line">Request timed out</p>
+              <div class="dialog-actions"><span>Cancel</span><span class="primary">Export</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="hero-becomes">becomes</p>
+        <div class="hero-preview-side">
+          <p class="stage-kicker">Finished ticket</p>
+          <dl class="ticket-fields hero-ticket-fields">
+            <div>
+              <dt>Title</dt>
+              <dd>Outlook CSV export fails with "Request timed out" on a 30-day range</dd>
+            </div>
+            <div>
+              <dt>Exact error text</dt>
+              <dd>Request timed out</dd>
+            </div>
+            <div>
+              <dt>App and version</dt>
+              <dd>Microsoft Outlook, version <span class="missing">not provided</span></dd>
+            </div>
+            <div>
+              <dt>Steps to reproduce</dt>
+              <dd>Open Outlook, start Export to CSV, choose Last 30 days, and run the export. The dialog returns Request timed out.</dd>
+            </div>
+          </dl>
+        </div>
+      </a>
     </section>
 
     <section class="demo-section" id="demo">
@@ -134,6 +221,7 @@
 
   <script src="js/cases.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/site.js"></script>
   <script>
     (function () {
       var links = document.querySelectorAll("[data-feedback]");
