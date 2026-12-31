@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClearTicket — screenshot to first-touch ticket</title>
+  <meta name="description" content="ClearTicket turns a screenshot and a vague one liner into a complete support ticket a technician can work on first touch, before the ticket ever reaches the help desk.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#demo">Skip to the demo</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">ClearTicket</a>
+      <nav class="site-nav" aria-label="Page">
+        <a href="#demo">Demo</a>
+        <a href="#how">How it works</a>
+        <a href="#pilot">Pilot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">Intake for small IT teams</p>
+      <h1>ClearTicket</h1>
+      <p class="lede">ClearTicket turns a screenshot and a vague one liner into a complete support ticket a technician can work on first touch, before the ticket ever reaches the help desk.</p>
+      <a class="cta" href="#pilot">Request a pilot</a>
+      <p class="demo-notice">This page is a canned demo. Nothing is uploaded, and no model is called. Every screenshot and ticket below is synthetic.</p>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Before and after</p>
+          <h2>See a messy intake become a ticket a technician can work</h2>
+          <p>Pick a case. The default view puts the original message beside the finished ticket. Walk the four stages when you want the middle of the process.</p>
+        </div>
+
+        <div class="viewer" id="viewer">
+          <div class="case-picker" id="case-picker" role="tablist" aria-label="Demo cases"></div>
+          <div class="stage-bar" id="stage-bar" role="tablist" aria-label="Demo stages"></div>
+          <div class="viewer-body" id="viewer-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>A short path from a vague report to a usable ticket</h2>
+          <p>The live product follows these five steps. This demo walks the same path with handmade examples.</p>
+        </div>
+        <ol class="flow">
+          <li>
+            <strong>Open a link.</strong>
+            No portal account and no app install. The user starts from the same place they already send mail or chat.
+          </li>
+          <li>
+            <strong>Send the screenshot and the sentence they already typed.</strong>
+            A screen capture or a phone photo of the monitor is enough, plus the one liner they were going to send anyway.
+          </li>
+          <li>
+            <strong>Read the image and redact what should not travel.</strong>
+            ClearTicket copies visible error text, app name, and settings, then hides passwords, email addresses, and other sensitive details it can spot. The user sees what was redacted.
+          </li>
+          <li>
+            <strong>Ask only the missing questions.</strong>
+            At most three: what were you trying to do, what changed, and does it happen every time.
+          </li>
+          <li>
+            <strong>Review, then submit.</strong>
+            The user checks the draft and can edit it. The technician receives a structured ticket with the original image attached. This demo shows locked canned drafts so you can judge the output.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="who">
+      <div class="wrap split-copy">
+        <div>
+          <p class="eyebrow">Who it is for</p>
+          <h2>Small teams that feel the follow-up tax every day</h2>
+          <p>First buyers are small MSPs and small internal IT teams, roughly 2 to 20 technicians, plus software support teams at small companies. They live in email and Teams, do not want to switch help desks, and lose time when a ticket arrives unusable.</p>
+        </div>
+        <div>
+          <h3>Not a fit</h3>
+          <p>ClearTicket is an intake layer, not a help desk. It is not for large enterprises on ServiceNow or Zendesk with built-in AI triage, healthcare workflows involving patient data, or anyone who needs a full help desk replacement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pilot">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Pilot offer</p>
+          <h2>Try it with one team before you change anything else</h2>
+        </div>
+        <div class="pilot-panel">
+          <p class="pilot-lead">Free 2 week pilot for one team, then a paid pilot at $149 flat for a team of up to 5 technicians.</p>
+          <p>Pricing is a hypothesis to test. Built-in AI triage usually rides on $19 to $55 per agent platform plans, and standalone triage layers start near $299 a month. ClearTicket aims to undercut that by doing one job, earlier, with no platform switch.</p>
+          <p>If the five cases look like tickets your technicians could work on first touch, the next step is a free pilot with your own redacted intake.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-alt" id="privacy">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Privacy</p>
+          <h2>Rules that do not move</h2>
+        </div>
+        <ul class="privacy-list">
+          <li>Redaction happens before the draft is shown, and the user can remove anything else.</li>
+          <li>The disclosure screen appears before the first model call, and again every time the provider changes.</li>
+          <li>Images are deleted on the retention schedule the pilot customer picks. The default is 30 days.</li>
+          <li>No submission is used to train anything.</li>
+          <li>Development never touches real tickets from any employer. This demo uses synthetic screenshots only.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>ClearTicket is a working name.</p>
+    </div>
+  </footer>
+
+  <script src="js/cases.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
